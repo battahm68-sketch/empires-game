@@ -1,0 +1,506 @@
+{
+  "tick": 1,
+  "year": 1200,
+  "fieldArmies": [
+    {
+      "id": "field-0-north-1",
+      "kingdomId": "north",
+      "originId": "north",
+      "targetId": "south",
+      "units": {
+        "infantry": 186,
+        "archers": 0,
+        "cavalry": 0
+      },
+      "soldiers": 186,
+      "strength": 186,
+      "distanceKm": 382,
+      "travelDays": 5,
+      "daysRemaining": 0,
+      "supplyFood": 0,
+      "dailyFood": 3,
+      "status": "defeat",
+      "createdYear": 1200,
+      "formation": "balanced",
+      "retreating": true,
+      "resolvedYear": 1200,
+      "attackerLosses": 94,
+      "defenderLosses": 59,
+      "battlePlan": "hold_line",
+      "battleEnvironment": {
+        "terrain": "forest",
+        "terrainLabel": "غابات",
+        "weather": "fog",
+        "weatherLabel": "ضباب",
+        "ambushTriggered": false
+      },
+      "battleReport": {
+        "winner": "south",
+        "prisoners": 0,
+        "loot": {
+          "gold": 0,
+          "food": 0
+        },
+        "attackerLossBreakdown": {
+          "infantry": 94,
+          "archers": 0,
+          "cavalry": 0
+        },
+        "defenderLossBreakdown": {
+          "infantry": 59,
+          "archers": 0,
+          "cavalry": 0
+        },
+        "environment": {
+          "terrain": "forest",
+          "terrainLabel": "غابات",
+          "weather": "fog",
+          "weatherLabel": "ضباب",
+          "ambushTriggered": false
+        }
+      }
+    }
+  ],
+  "kingdoms": [
+    {
+      "id": "north",
+      "name": "مملكة الشمال",
+      "ruler": "الملك ألدريك",
+      "treasury": 1200,
+      "food": 885,
+      "wood": 700,
+      "stone": 500,
+      "iron": 300,
+      "taxRate": 10,
+      "stability": 76,
+      "legitimacy": 76,
+      "population": 4200,
+      "buildings": {
+        "farm": 2,
+        "market": 1,
+        "barracks": 1
+      },
+      "relations": {
+        "south": 15,
+        "east": 5
+      },
+      "army": 220,
+      "mapPosition": {
+        "x": 80,
+        "y": 100
+      },
+      "fortification": 50,
+      "armyUnits": {
+        "infantry": 220,
+        "archers": 0,
+        "cavalry": 0
+      },
+      "sovereignId": "north",
+      "marketStock": {
+        "food": 180,
+        "wood": 120,
+        "stone": 100,
+        "iron": 70
+      },
+      "politics": {
+        "parties": [
+          {
+            "id": "north-party-crown",
+            "name": "أنصار التاج",
+            "ideology": "traditionalist",
+            "leader": "مجلس النبلاء",
+            "support": 35,
+            "spent": 0
+          },
+          {
+            "id": "north-party-reform",
+            "name": "حركة الإصلاح",
+            "ideology": "reformist",
+            "leader": "مجلس الإصلاح",
+            "support": 30,
+            "spent": 0
+          },
+          {
+            "id": "north-party-merchants",
+            "name": "رابطة التجار",
+            "ideology": "merchant",
+            "leader": "مجلس التجار",
+            "support": 25,
+            "spent": 0
+          }
+        ],
+        "elections": [],
+        "government": null,
+        "protest": null,
+        "approval": 76,
+        "unrest": 0
+      }
+    },
+    {
+      "id": "south",
+      "name": "مملكة الجنوب",
+      "ruler": "الملكة ليانا",
+      "treasury": 450,
+      "food": 1100,
+      "wood": 450,
+      "stone": 650,
+      "iron": 260,
+      "taxRate": 8,
+      "stability": 88,
+      "legitimacy": 84,
+      "population": 3900,
+      "buildings": {
+        "farm": 3,
+        "market": 1,
+        "barracks": 1
+      },
+      "relations": {
+        "north": 15,
+        "east": 20
+      },
+      "army": 361,
+      "mapPosition": {
+        "x": 360,
+        "y": 360
+      },
+      "fortification": 50,
+      "armyUnits": {
+        "infantry": 361,
+        "archers": 0,
+        "cavalry": 0
+      },
+      "annexedBy": "north",
+      "sovereignId": "north",
+      "annexation": {
+        "tributeRate": 20,
+        "loyalty": 70,
+        "unrest": 15
+      },
+      "provinceAdministration": {
+        "governor": "حاكم",
+        "competence": 70,
+        "policy": "balanced",
+        "taxRate": 8,
+        "tributeRate": 20,
+        "loyalty": 70,
+        "unrest": 15,
+        "investmentReceived": 0
+      },
+      "marketStock": {
+        "food": 180,
+        "wood": 120,
+        "stone": 100,
+        "iron": 70
+      },
+      "districts": [
+        {
+          "id": "south-district-1",
+          "name": "الدائرة المركزية",
+          "population": 1560,
+          "steward": "سالم",
+          "competence": 90,
+          "focus": "security",
+          "budget": 48,
+          "stability": 88,
+          "loyalty": 70.4,
+          "serviceLevel": 40,
+          "security": 42.31999999999999,
+          "foodReserve": 0,
+          "lastUpdateYear": 1200
+        },
+        {
+          "id": "south-district-2",
+          "name": "الدائرة الزراعية",
+          "population": 1365,
+          "steward": "غير معين",
+          "competence": 50,
+          "focus": "agriculture",
+          "budget": 0,
+          "stability": 88,
+          "loyalty": 69.80000000000001,
+          "serviceLevel": 40,
+          "security": 40,
+          "foodReserve": 0,
+          "lastUpdateYear": 1200
+        },
+        {
+          "id": "south-district-3",
+          "name": "الدائرة الحدودية",
+          "population": 975,
+          "steward": "غير معين",
+          "competence": 50,
+          "focus": "security",
+          "budget": 0,
+          "stability": 88,
+          "loyalty": 69.80000000000001,
+          "serviceLevel": 40,
+          "security": 40,
+          "foodReserve": 0,
+          "lastUpdateYear": 1200
+        }
+      ],
+      "politics": {
+        "parties": [
+          {
+            "id": "south-party-crown",
+            "name": "أنصار التاج",
+            "ideology": "traditionalist",
+            "leader": "مجلس النبلاء",
+            "support": 35,
+            "spent": 0
+          },
+          {
+            "id": "south-party-reform",
+            "name": "حركة الإصلاح",
+            "ideology": "reformist",
+            "leader": "مجلس الإصلاح",
+            "support": 30,
+            "spent": 0
+          },
+          {
+            "id": "south-party-merchants",
+            "name": "رابطة التجار",
+            "ideology": "merchant",
+            "leader": "مجلس التجار",
+            "support": 25,
+            "spent": 0
+          }
+        ],
+        "elections": [],
+        "government": null,
+        "protest": null,
+        "approval": 86,
+        "unrest": 0
+      }
+    },
+    {
+      "id": "east",
+      "name": "إمارة الشرق",
+      "ruler": "الأمير كايل",
+      "treasury": 900,
+      "food": 650,
+      "wood": 800,
+      "stone": 400,
+      "iron": 380,
+      "taxRate": 12,
+      "stability": 68,
+      "legitimacy": 62,
+      "population": 3100,
+      "buildings": {
+        "farm": 1,
+        "market": 2,
+        "barracks": 1
+      },
+      "relations": {
+        "north": 5,
+        "south": 20
+      },
+      "army": 360,
+      "mapPosition": {
+        "x": 620,
+        "y": 130
+      },
+      "fortification": 50,
+      "sovereignId": "east",
+      "marketStock": {
+        "food": 180,
+        "wood": 120,
+        "stone": 100,
+        "iron": 70
+      },
+      "politics": {
+        "parties": [
+          {
+            "id": "east-party-crown",
+            "name": "أنصار التاج",
+            "ideology": "traditionalist",
+            "leader": "مجلس النبلاء",
+            "support": 35,
+            "spent": 0
+          },
+          {
+            "id": "east-party-reform",
+            "name": "حركة الإصلاح",
+            "ideology": "reformist",
+            "leader": "مجلس الإصلاح",
+            "support": 30,
+            "spent": 0
+          },
+          {
+            "id": "east-party-merchants",
+            "name": "رابطة التجار",
+            "ideology": "merchant",
+            "leader": "مجلس التجار",
+            "support": 25,
+            "spent": 0
+          }
+        ],
+        "elections": [],
+        "government": null,
+        "protest": null,
+        "approval": 65,
+        "unrest": 0
+      }
+    }
+  ],
+  "families": [
+    {
+      "id": "house-north",
+      "kingdomId": "north",
+      "name": "آل ألدريك",
+      "members": [
+        {
+          "id": "n1",
+          "name": "ألدريك",
+          "role": "الحاكم",
+          "age": 48,
+          "alive": true,
+          "heir": false
+        },
+        {
+          "id": "n2",
+          "name": "إليان",
+          "role": "الأميرة",
+          "age": 21,
+          "alive": true,
+          "heir": false,
+          "parentId": "n1"
+        },
+        {
+          "id": "n3",
+          "name": "رودريك",
+          "role": "الأمير",
+          "age": 17,
+          "alive": true,
+          "heir": true,
+          "parentId": "n1"
+        }
+      ]
+    },
+    {
+      "id": "house-south",
+      "kingdomId": "south",
+      "name": "آل ليانا",
+      "members": [
+        {
+          "id": "s1",
+          "name": "ليانا",
+          "role": "الحاكمة",
+          "age": 39,
+          "alive": true,
+          "heir": false
+        },
+        {
+          "id": "s2",
+          "name": "مارا",
+          "role": "الأميرة",
+          "age": 16,
+          "alive": true,
+          "heir": true,
+          "parentId": "s1"
+        }
+      ]
+    },
+    {
+      "id": "house-east",
+      "kingdomId": "east",
+      "name": "آل كايل",
+      "members": [
+        {
+          "id": "e1",
+          "name": "كايل",
+          "role": "الحاكم",
+          "age": 44,
+          "alive": true,
+          "heir": false
+        },
+        {
+          "id": "e2",
+          "name": "دارين",
+          "role": "الأمير",
+          "age": 19,
+          "alive": true,
+          "heir": true,
+          "parentId": "e1"
+        }
+      ]
+    }
+  ],
+  "diplomacy": [
+    {
+      "id": "d1",
+      "from": "north",
+      "to": "south",
+      "type": "trade",
+      "status": "active",
+      "turnsLeft": 5
+    },
+    {
+      "id": "d2",
+      "from": "south",
+      "to": "east",
+      "type": "non_aggression",
+      "status": "active",
+      "turnsLeft": 4
+    }
+  ],
+  "events": [
+    {
+      "id": "ev1-6",
+      "year": 1200,
+      "text": "تم تحديث خدمات وأمن وولاء الدوائر المحلية لمدة 2 يومًا.",
+      "kind": "district"
+    },
+    {
+      "id": "ev1-5",
+      "year": 1200,
+      "text": "عيّنت مملكة الجنوب سالم مسؤولًا عن الدائرة المركزية بميزانية 50 ذهب.",
+      "kind": "district"
+    },
+    {
+      "id": "ev1-4",
+      "year": 1200,
+      "text": "قسّمت مملكة الشمال مقاطعة مملكة الجنوب إلى ثلاث دوائر إدارية محلية.",
+      "kind": "district"
+    },
+    {
+      "id": "ev1-3",
+      "year": 1200,
+      "text": "انسحب جيش مملكة الشمال في معركة ضد مملكة الجنوب. خسائر المهاجم 94 والمدافع 59.",
+      "kind": "battle"
+    },
+    {
+      "id": "ev0-2",
+      "year": 1200,
+      "text": "وصل جيش مملكة الشمال إلى حدود مملكة الجنوب.",
+      "kind": "military"
+    },
+    {
+      "id": "ev0-1",
+      "year": 1200,
+      "text": "تحرك جيش مملكة الشمال نحو مملكة الجنوب لمسافة 382 كم؛ الوصول المتوقع خلال 5 أيام.",
+      "kind": "military"
+    },
+    {
+      "id": "ev0",
+      "year": 1200,
+      "text": "بدأ عصر الممالك الثلاث.",
+      "kind": "world"
+    }
+  ],
+  "aiLog": [],
+  "rebellions": [],
+  "councils": {
+    "north": {},
+    "south": {},
+    "east": {}
+  },
+  "spyMissions": [],
+  "intelligenceReports": [],
+  "caravans": [],
+  "prisonerRecords": [],
+  "wars": [],
+  "territorialHistory": [],
+  "internationalOrganizations": [],
+  "internationalResolutions": []
+}
